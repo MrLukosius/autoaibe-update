@@ -1,5 +1,5 @@
 {
-  "version": "1.4.0",
-  "apk_url": "https://drive.google.com/uc?export=download&id=1cIIIsqWvNRCUxXODiSeNckuicTlcubQ8",
-  "message": "Nauja versija 1.4.0: navigacija programėlėje, kamščiai, klientų eilės keitimas maršrute, darbo pradžia, pertrauka ir pabaiga. Kol dirbi, kolegos mato tavo vietą žemėlapyje. Baigus darbą ji ištrinama."
+  "version": "1.4.1",
+  "apk_url": "https://drive.google.com/uc?export=download&id=17A90ZanRhtmopcZwJsSeA3Xz0Z_Sx8YQ",
+  "message": "Nauja versija 1.4.1: Sutvarkyti bugai lokacijos android ir web versijose, pirmą kartą pradėjus darbą po atnaujimo leiskite visus leidimus."
 }
